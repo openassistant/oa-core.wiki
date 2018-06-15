@@ -1,16 +1,16 @@
-# Platform-Specific
+# General
 
-## macOS
+# macOS
 
 Prerequisite: [Homebrew](https://brew.sh)
 
-### Basic System Dependencies
+## Basic System Dependencies
 
 _Install Python3_: `brew install python`
 
 _Install Python3 Dependencies_: `pip3 install ${PYTHON_PKGS}`
 
-### Open Assistant Modules
+## Open Assistant Modules
 
 Audio Support (gstreamer): `brew install gst-python --with-python --without-python@2`
 
@@ -33,4 +33,4 @@ pocketsphinx
 `./autogen.sh && make install`
 
 
-## Windows
+# Windows
