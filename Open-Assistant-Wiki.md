@@ -1,9 +1,9 @@
-# Welcome to the Open Assistant Wiki!
+## Welcome to the Open Assistant Wiki!
 
-## Getting Started
+### Getting Started
 
 [Installing Dependencies](Installing-Dependencies)
 
-## Hacking
+### Hacking
 
-## Contributing
+### Contributing
