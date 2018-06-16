@@ -1,4 +1,4 @@
-# Welcome to the oa-core wiki!
+# Welcome to the Open Assistant Wiki!
 
 ## Getting Started
 
