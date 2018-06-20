@@ -38,8 +38,6 @@ pocketsphinx
 
 _Install Python3_: https://www.python.org/downloads/windows/
 
-_Install Python3 Dependencies_: `pip3 install ${PYTHON_PKGS}`
-
 ## Open Assistant Modules
   
  `pip3 install pywin32 keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
