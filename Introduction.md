@@ -10,7 +10,7 @@ Open Assistant is private. Your voice never leaves your machine. Everything runs
 
 Open Assistant is connected. Join a global team of passionate developers with a dream: Open AI For Everyone. This is a young functional prototype with a grand long-term vision. Help shape our system at these critical early stages!
 
-# VUI: Voice User Interface
+## VUI: Voice User Interface
 
 Our first step towards open source artificial intelligence is a VUI, or a “voice user interface.”
 
