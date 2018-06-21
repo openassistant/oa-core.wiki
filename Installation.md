@@ -1,4 +1,4 @@
-## Windows
+# Windows
 
 **Experimental** "**exe**": http://openassistant.org/download/oa-alpha-windows-0.2.2.zip
 
@@ -12,7 +12,7 @@ Install Python3: https://www.python.org/downloads/windows/
   
  `pip3 install pywin32 keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
-## macOS
+# macOS
 
 **Prerequisite**: [Homebrew](https://brew.sh)
 
@@ -46,13 +46,13 @@ _pocketsphinx_
 
 `./autogen.sh && make install`
 
-## Ubuntu Linux:
+# Ubuntu Linux:
 
 `sudo apt-get install -y python python-dev python-pip build-essential swig git libpulse-dev espeak`
 
 `pip3 install keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
-## Arch Linux:
+# Arch Linux:
 
 `sudo pacman -S swig espeak`
 
