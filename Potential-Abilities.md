@@ -1,5 +1,3 @@
-## Potential Abilities
-
 **System**: listening confirmation / audio detection / microphone calibration, open / close assistant, time, date, day of the week, diagnostics (drive space, temperature, cpu activity), opening / closing applications, copy / paste, window focus, interactive command configuration, logoff / suspend / shutdown.
 
 **Network**: status (online / offline), enable / disable, ip address, ping, speed test.
