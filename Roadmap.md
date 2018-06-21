@@ -20,25 +20,25 @@
 
 * Eye tracking system (mouse control via eyes and video camera):
 
-> https://github.com/esdalmaijer/webcam-eyetracker
+  > https://github.com/esdalmaijer/webcam-eyetracker
 
-> https://github.com/esdalmaijer/PyGaze
+  > https://github.com/esdalmaijer/PyGaze
 
-> https://github.com/pupil-labs/pupil
+  > https://github.com/pupil-labs/pupil
 
 * Emotional interaction / lip reading (advanced functionality):
 
-> https://github.com/deepconvolution/LipNet
+  > https://github.com/deepconvolution/LipNet
 
-> https://github.com/rizkiarm/LipNet
+  > https://github.com/rizkiarm/LipNet
 
 * 3D object creation via voice using programmable Openscad:
 
-> https://github.com/SolidCode/SolidPython
+  > https://github.com/SolidCode/SolidPython
 
 * Build simple installers for all operating systems via PyInstaller:
 
-> http://www.pyinstaller.org
+  > http://www.pyinstaller.org
 
 
 
