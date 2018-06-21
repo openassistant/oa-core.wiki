@@ -10,7 +10,7 @@
 
 **Parts** (**Modules**):
 
-`console` - Display messages in the console.
+`console` - Display text messages on the screen.
 
 `display` - Show messages/windows/dialogs/video in Python web browser (under development).
 
