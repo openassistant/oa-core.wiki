@@ -1,4 +1,4 @@
-* Develop more default abilities and minds.
+* Develop additional abilities and default minds.
 
 * Install new voice synthesis options. 
 
@@ -9,6 +9,10 @@
 * Create a cross-platform GUI with message console, logging, and audio-triggered animated graphics.
 
 * Make OA work transparently in Windows, Mac, Linux, and all other operating systems.
+
+* Build simple installers for all operating systems via PyInstaller:
+
+  > http://www.pyinstaller.org
 
 * Establish a database with internal connections.
 
@@ -35,11 +39,3 @@
 * 3D object creation via voice using programmable Openscad:
 
   > https://github.com/SolidCode/SolidPython
-
-* Build simple installers for all operating systems via PyInstaller:
-
-  > http://www.pyinstaller.org
-
-
-
-
