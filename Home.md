@@ -8,6 +8,8 @@
 
 [Potential Abilities](Potential-Abilities)
 
+[Roadmap](Roadmap)
+
 [Links](Links)
 
 [Glossary](Glossary)
