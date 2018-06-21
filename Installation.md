@@ -1,4 +1,12 @@
-# General
+# Windows
+
+## Basic System Dependencies
+
+_Install Python3_: https://www.python.org/downloads/windows/
+
+## Open Assistant Modules
+  
+ `pip3 install pywin32 keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
 # macOS
 
@@ -32,12 +40,3 @@ pocketsphinx
 `git clone https://github.com/cmusphinx/pocketsphinx.git`
 `./autogen.sh && make install`
 
-# Windows
-
-## Basic System Dependencies
-
-_Install Python3_: https://www.python.org/downloads/windows/
-
-## Open Assistant Modules
-  
- `pip3 install pywin32 keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
