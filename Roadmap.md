@@ -4,7 +4,7 @@
 
 * Keyboard command input.
 
-* Test various speech recognition packages. Develop multiple language and accent support packages.
+* Test various speech recognition systems. Develop multiple language and accent support packages.
 
 * Develop a cross-platform GUI with message console, logging, and audio-responsive animated graphics.
 
