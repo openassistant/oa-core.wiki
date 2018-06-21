@@ -16,32 +16,34 @@ Install Python3: https://www.python.org/downloads/windows/
 
 **Prerequisite**: [Homebrew](https://brew.sh)
 
-## Basic System Dependencies
+## System Dependencies
 
-_Install Python3_: `brew install python`
+Install Python3: `brew install python`
 
-_Install Python3 Dependencies_: `pip3 install ${PYTHON_PKGS}`
+Install Python3 Dependencies: `pip3 install ${PYTHON_PKGS}`
 
 ## Modules
 
 **Audio Support** (gstreamer): `brew install gst-python --with-python --without-python@2`
 
-**Older versions of Homebrew require** `--with-python3 --without-python`, check your version's formula options.
+Older versions of Homebrew require `--with-python3 --without-python`, check your version's formula options.
 
-_Support for autoaudiosrc_: `brew install gst-plugins-good`
+Support for autoaudiosrc: `brew install gst-plugins-good`
 
 **Speech Recognition** (Sphinx):
 
 _Build tools_: `brew install autoconf libtool automake swig`
 
-sphinxbase
+_sphinxbase_
 
 `git clone https://github.com/cmusphinx/sphinxbase.git`
+
 `./autogen.sh && make install`
 
-pocketsphinx
+_pocketsphinx_
 
 `git clone https://github.com/cmusphinx/pocketsphinx.git`
+
 `./autogen.sh && make install`
 
 # Ubuntu Linux:
