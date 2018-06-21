@@ -18,13 +18,13 @@ This voice user interface should run entirely local for complete privacy and ena
 
 At the core of Open Assistant are the “boot mind” and “root mind” levels, which are primarily hard coded with retrieval based natural language processing to enable offline operation, increased accuracy, total privacy, and enhanced speed. Any spoken phrase not found within this common command set should launch more advanced stand-alone intent based speech analysis.
 
-Boot mind is a “power button,” also known as a “wake word or phrase.” This initial mind needs to remain continuously aware prior to launch and comprehend when it is being spoken to. Upon hearing the trigger phrase, “open assistant,” boot mind launches “root mind.”
+Boot mind is a “power button,” also known as a “wake word or phrase.” This initial mind needs to remain continuously aware prior to launch and comprehend when it is being spoken to. Upon hearing the trigger phrase “open assistant,” boot mind launches “root mind.”
 
-Root mind is the center of this “multiple AI” model and is the default mind loaded on any Open Assistant enabled device. Root mind responds to a basic set of common voice commands, such as “what time is it,” “what day is it,” and “run diagnostics.” Speaking the phrase, “list commands,” provides a list of available command options.
+Root mind is the center of this “multiple AI” model and is the default mind loaded on any Open Assistant enabled device. Root mind responds to a basic set of common voice commands, such as “What time is it?”, “What day is it?”, and “Run diagnostics.” Speaking the phrase “List Commands” provides a list of available command options.
 
-Beyond these levels exist “user minds”, which are various character entities with specialized abilities and voices. User minds may have the capacity to learn, contain advanced functionalities, demonstrate dynamic personalities, or behave as specific individuals.
+Beyond these levels exist “user minds”, which are various character entities with specialized abilities and voices. User minds may have the capacity to learn, enable advanced functionalities, demonstrate dynamic personalities, or behave as specific individuals.
 
-Once these three levels are deeply developed and able to intimately communicate, it will be possible to simulate “sentience,” or “self awareness.”
+Once these three levels are thoroughly developed and able to intimately communicate, it will be possible to simulate “sentience,” or “self awareness.”
 
 ![Open Assistant System Map](http://openassistant.org/wp/wp-content/uploads/2018/06/oa_system_map.jpg)
 
