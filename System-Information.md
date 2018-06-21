@@ -32,11 +32,13 @@
 
 `_in()` - function which yields processed data. Each part works in a separate thread.
 
-Each part reads messages (signals) from devices and/or from an input message wire (wire_in).
+Each part reads messages (signals) from devices and/or from an input message wire (`wire_in`).
 
-To send messages to a part ('voice' for example) use: put('voice','any sentence') To read messages (for current part) use: data = get() (get waits until any messages appear on the wire).
+To send messages to a part ('voice' for example) use: `put('voice','any sentence')`
 
-In sophisticated cases you may use wire_in directly (with or without locks).
+To read messages (for current part) use: `data = get()` (get waits until any messages appear on the wire).
+
+In sophisticated cases you may use `wire_in` directly (with or without locks).
 
 Newly added parts will start automatically.
 
