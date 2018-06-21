@@ -30,7 +30,7 @@
 
 **About Parts**:
 
-_in() - function which yields processed data. Each part works in a separate thread.
+`_in()` - function which yields processed data. Each part works in a separate thread.
 
 Each part reads messages (signals) from devices and/or from an input message wire (wire_in).
 
