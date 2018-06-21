@@ -4,9 +4,11 @@
 
 [Introduction](Introduction)
 
-[Installing Dependencies](Installing-Dependencies)
+[Installation](Installation)
 
 [Potential Abilities](Potential-Abilities)
+
+[System Information](System-Information)
 
 [Roadmap](Roadmap)
 
