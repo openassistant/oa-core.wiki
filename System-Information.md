@@ -4,7 +4,7 @@
 
 **Minds**:
 
-`boot` - First mind booted. Listens for "_Open Assistant!_" vocal command to launch root mind.
+`boot` - First mind booted. Listens for "_Open Assistant_" vocal command to launch root mind.
 
 `root` - Core system mind (will be configured specifically for various operating systems).
 
