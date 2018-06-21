@@ -6,9 +6,9 @@ Download, [unzip](http://www.peazip.org), and click "oa.exe" found within the "O
 
 ## Basic System Dependencies
 
-_Install Python3_: https://www.python.org/downloads/windows/
+Install Python3: https://www.python.org/downloads/windows/
 
-## Modules
+## Install Modules
   
  `pip3 install pywin32 keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
