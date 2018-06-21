@@ -1,10 +1,10 @@
-## Run Open Assistant:
+## Launch Open Assistant:
 
 `python3 oa.py`
 
 ## Default Vocal Commands:
 
-_Make sure your microphone is working and levels are set properly. A test recording with [Audacity](https://www.audacityteam.org) can accomplish this_.
+(_Make sure your microphone is working and levels are set properly. A test recording with [Audacity](https://www.audacityteam.org) can accomplish this_.)
 
 Say "_Boot mind!_" as a listening test. If you hear R2D2, boot mind is listening.
 
