@@ -1,6 +1,6 @@
 # Windows
 
-## Experimental "EXE": http://openassistant.org/download/oa-alpha-windows-0.2.2.zip
+**Experimental** "**exe**": http://openassistant.org/download/oa-alpha-windows-0.2.2.zip
 
 Download, [unzip](http://www.peazip.org), and click "oa.exe" found within the "Open Assistant" folder.
 
