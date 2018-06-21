@@ -1,28 +1,28 @@
-# Windows
+## Windows
 
 **Experimental** "**exe**": http://openassistant.org/download/oa-alpha-windows-0.2.2.zip
 
 Download, [unzip](http://www.peazip.org), and click "oa.exe" found within the "Open Assistant" folder.
 
-## Basic System Dependencies
+### Basic System Dependencies
 
 Install Python3: https://www.python.org/downloads/windows/
 
-## Install Modules
+### Install Modules
   
  `pip3 install pywin32 keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
-# macOS
+## macOS
 
 **Prerequisite**: [Homebrew](https://brew.sh)
 
-## System Dependencies
+### Dependencies:
 
 Install Python3: `brew install python`
 
 Install Python3 Dependencies: `pip3 install ${PYTHON_PKGS}`
 
-## Modules
+### Modules:
 
 **Audio Support** (gstreamer): `brew install gst-python --with-python --without-python@2`
 
@@ -46,13 +46,13 @@ _pocketsphinx_
 
 `./autogen.sh && make install`
 
-# Ubuntu Linux:
+## Ubuntu Linux:
 
 `sudo apt-get install -y python python-dev python-pip build-essential swig git libpulse-dev espeak`
 
 `pip3 install keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
-# Arch Linux:
+## Arch Linux:
 
 `sudo pacman -S swig espeak`
 
