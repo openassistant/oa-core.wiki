@@ -1,4 +1,4 @@
-# Welcome to Open Assistant!
+# Welcome to Open Assistant
 
 ## Make Your Own Minds
 
