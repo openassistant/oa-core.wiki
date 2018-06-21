@@ -1,16 +1,20 @@
 # Windows
 
+## Experimental "EXE": http://openassistant.org/download/oa-alpha-windows-0.2.2.zip
+
+Download, [unzip](http://www.peazip.org), and click "oa.exe" found within the "Open Assistant" folder.
+
 ## Basic System Dependencies
 
 _Install Python3_: https://www.python.org/downloads/windows/
 
-## Open Assistant Modules
+## Modules
   
  `pip3 install pywin32 keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
 # macOS
 
-Prerequisite: [Homebrew](https://brew.sh)
+**Prerequisite**: [Homebrew](https://brew.sh)
 
 ## Basic System Dependencies
 
@@ -18,15 +22,15 @@ _Install Python3_: `brew install python`
 
 _Install Python3 Dependencies_: `pip3 install ${PYTHON_PKGS}`
 
-## Open Assistant Modules
+## Modules
 
-Audio Support (gstreamer): `brew install gst-python --with-python --without-python@2`
+**Audio Support** (gstreamer): `brew install gst-python --with-python --without-python@2`
 
 **Older versions of Homebrew require** `--with-python3 --without-python`, check your version's formula options.
 
 _Support for autoaudiosrc_: `brew install gst-plugins-good`
 
-Speech Recognition (Sphinx):
+**Speech Recognition** (Sphinx):
 
 _Build tools_: `brew install autoconf libtool automake swig`
 
@@ -39,4 +43,16 @@ pocketsphinx
 
 `git clone https://github.com/cmusphinx/pocketsphinx.git`
 `./autogen.sh && make install`
+
+# Ubuntu Linux:
+
+`sudo apt-get install -y python python-dev python-pip build-essential swig git libpulse-dev espeak`
+
+`pip3 install keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
+
+# Arch Linux:
+
+`sudo pacman -S swig espeak`
+
+`pip3 install keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
