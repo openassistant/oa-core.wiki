@@ -6,9 +6,9 @@
 
 [Installation](Installation)
 
-[Potential Abilities](Potential-Abilities)
-
 [System Information](System-Information)
+
+[Potential Abilities](Potential-Abilities)
 
 [Roadmap](Roadmap)
 
