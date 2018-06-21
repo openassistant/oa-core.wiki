@@ -8,4 +8,6 @@
 
 [Links](Links)
 
+[Glossary](Glossary)
+
 
