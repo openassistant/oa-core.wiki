@@ -6,6 +6,8 @@
 
 [Installing Dependencies](Installing-Dependencies)
 
+[Potential Abilities](Potential-Abilities)
+
 [Links](Links)
 
 [Glossary](Glossary)
