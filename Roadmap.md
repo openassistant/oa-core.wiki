@@ -6,7 +6,7 @@
 
 * Test various speech recognition systems. Develop multiple language and accent support packages.
 
-* Develop a cross-platform GUI with message console, logging, and audio-responsive animated graphics.
+* Create a cross-platform GUI with message console, logging, and audio-triggered animated graphics.
 
 * Make OA work transparently in Windows, Mac, Linux, and all other operating systems.
 
