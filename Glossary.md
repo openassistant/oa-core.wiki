@@ -10,12 +10,16 @@
 
 **Core** - System center.
 
+**Messages** - Signals or data sent on the wire between parts.
+
 **Mind** - Entity of perception, ability execution, and response.
 
 “**Open Assistant**” - Vocal command to launch Root Mind.
 
-**Part** - Specific piece which performs a function (example: eye, ear, voice).
+**Part** - Specific piece (module) which performs a function (example: eye, ear, voice).
 
 **Root Mind** - Core mind enabling basic system abilities. Opens user minds.
 
 **User Mind** - Character mind containing specialized behavior and abilities.
+
+**Wire** - Connection between parts which transmits and receives messages.
