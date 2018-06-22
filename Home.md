@@ -1,19 +1,19 @@
 # Open Assistant Wiki
 
-## [Introduction](Introduction)
+### [Introduction](Introduction)
 
-## [Installation](Installation)
+### [Installation](Installation)
 
-## [Using Open Assistant](Using-Open-Assistant)
+### [Using Open Assistant](Using-Open-Assistant)
 
-## [System Information](System-Information)
+### [System Information](System-Information)
 
-## [Potential Abilities](Potential-Abilities)
+### [Potential Abilities](Potential-Abilities)
 
-## [Roadmap](Roadmap)
+### [Roadmap](Roadmap)
 
-## [Links](Links)
+### [Links](Links)
 
-## [Glossary](Glossary)
+### [Glossary](Glossary)
 
 
