@@ -1,1 +1,1 @@
-[![Open Source AI OS](http://openassistant.org/wp/wp-content/uploads/2018/06/oa_header_1024.png)](http://openassistant.org)
+[![Open Source AI OS](http://openassistant.org/wp/wp-content/uploads/2018/06/oa_header_1024.png)](http://openassistant.org/wp/)
