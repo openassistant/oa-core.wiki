@@ -1,6 +1,6 @@
 ## Open Assistant Glossary
 
-**Ability** - Functions enabled by a mind with a command.
+**Ability** - Task enabled by a mind with a command.
 
 **Boot Mind** - “Power button.” Initial listening mind which opens Root Mind.
 
