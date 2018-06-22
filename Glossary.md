@@ -6,7 +6,7 @@
 
 “**Close Assistant**” - Vocal command to close a mind.
 
-**Command** - Verbal or visual instruction to perform a task.
+**Command** - Verbal or visual instruction to perform a ability.
 
 **Core** - System center.
 
