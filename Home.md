@@ -1,6 +1,4 @@
-## Welcome to Open Assistant
-
-### Getting Started
+## Open Assistant Wiki
 
 [Introduction](Introduction)
 
