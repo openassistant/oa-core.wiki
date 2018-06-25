@@ -1,6 +1,6 @@
 * Test current version on multiple platforms and submit [issues](https://github.com/openassistant/oa-core/issues).
 
-* Develop additional abilities and default minds.
+* Develop additional [abilities](https://github.com/openassistant/oa-core/wiki/Potential-Abilities) and default minds.
 
 * Install new voice synthesis options. 
 
