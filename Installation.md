@@ -52,13 +52,20 @@ _pocketsphinx_
 
 `./autogen.sh && make install`
 
-# Ubuntu Linux:
+# Linux
+
+The package names may differ, the idea is the same..
+
+* python3-dev
+* libasound2-dev
+
+## Ubuntu Linux:
 
 `sudo apt-get install -y python python-dev python-pip build-essential swig git libpulse-dev espeak`
 
 `pip3 install keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
-# Arch Linux:
+## Arch Linux:
 
 `sudo pacman -S swig espeak`
 
