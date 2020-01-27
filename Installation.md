@@ -12,6 +12,12 @@ Install Python3: https://www.python.org/downloads/windows/
   
  `pip3 install pywin32 keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
 
+### Other
+
+Maybe use [a package manager](https://chocolatey.org)
+
+* swig
+
 # macOS
 
 **Prerequisite**: [Homebrew](https://brew.sh)
