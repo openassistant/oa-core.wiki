@@ -1,3 +1,5 @@
+## [OA Download Page](https://openassistant.org/download/)
+
 # Windows
 
 **Experimental** "**exe**": http://openassistant.org/download/oa-alpha-windows-0.2.2.zip
