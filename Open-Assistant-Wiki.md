@@ -1,5 +1,3 @@
-# Open Assistant Wiki
-
 ### [Introduction](Introduction)
 
 ### [Installation](Installation)
