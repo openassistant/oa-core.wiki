@@ -1,4 +1,4 @@
-## [OA Download Page](https://openassistant.org/download/)
+## [OA Download Page](https://openassistant.org/wp/download/)
 
 # Windows
 
