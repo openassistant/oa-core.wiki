@@ -14,17 +14,21 @@ This is a young functional prototype with a grand long-term vision. Help shape o
 
 Our first step towards open source artificial intelligence is a VUI, or a “voice user interface.”
 
-This voice user interface should run entirely local for complete privacy and enable most common system tasks to be completed with simple spoken commands. A few conversational elements need to be included as well, for listening verification and entertainment purposes. 
+This voice user interface should run entirely local for complete privacy and enable most common system tasks to be completed with simple spoken commands. A few conversational elements are helpful as well, for listening verification and entertainment purposes. 
 
-At the core of Open Assistant are the “boot mind” and “root mind” levels, which are primarily hard coded with retrieval based natural language processing to enable offline operation, increased accuracy, total privacy, and enhanced speed. Any spoken phrase not found within this common command set should launch more advanced stand-alone intent based speech analysis.
+At the core of Open Assistant are “boot mind” and “root mind”, which are primarily hard coded with retrieval based natural language processing to enable offline operation, increased accuracy, total privacy, and enhanced speed. Any spoken phrase not found within this common command set should eventually launch more advanced stand-alone intent based speech analysis.
 
-Boot mind is a “power button,” also known as a “wake word or phrase.” This initial mind needs to remain continuously aware prior to launch and comprehend when it is being spoken to. Upon hearing the trigger phrase “_Open Assistant_,” boot mind launches “root mind.”
+Boot mind is a “power button,” also known as a “wake word or phrase.” This initial mind needs to remain continuously aware prior to launch and comprehend when it is being spoken to. Upon hearing a trigger phrase such as “_Open Assistant_,” boot mind launches “root mind” and a default "user mind."
 
-Root mind is the center of this “multiple AI” model and is the default mind loaded on any Open Assistant enabled device. Root mind responds to a basic set of common voice commands, such as “_What time is it?_”, “_What day is it?_”, and “_Run Diagnostics_.” Speaking the phrase “_List Commands_” provides a list of available command options.
+Root mind is the second layer of this “multiple level” concept and would be configured to enable situational, as well as sensory perception, such as sight, location awareness, or temperature.
 
-Beyond these levels exist “user minds”, which are various character entities with specialized abilities and voices. User minds may have the capacity to learn, enable advanced functionalities, demonstrate dynamic personalities, or behave as specific individuals.
+Along with boot and root mind exist multiple “user minds”, which are various character entities with specialized abilities, voices, and behaviors. 
 
-Once these three levels are thoroughly developed and able to intimately communicate, it will be possible to simulate “sentience,” or “self awareness.”
+User minds have the capacity to respond to external vocal commands, physical gestures, and ultimately thoughts ([BCI](https://en.wikipedia.org/wiki/Brain%E2%80%93computer_interface)).
+
+User minds would react to the environment, thanks to internal communication with root mind, grow in learning, perform specific functionalities, demonstrate dynamic personalities, and act as particular individuals.
+
+Once these three levels are fully developed and able to intercommunicate, it would be possible to effectively simulate “sentience,” or “self awareness.”
 
 ![Open Assistant System Map](http://openassistant.org/wp/wp-content/uploads/2018/06/oa_system_map.jpg)
 
