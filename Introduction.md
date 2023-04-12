@@ -12,6 +12,8 @@ This is a young functional prototype with a grand long-term vision. Help shape o
 
 ## Open Assistant Vision
 
+![Open Assistant System Map](http://openassistant.org/wp/wp-content/uploads/2018/06/oa_system_map.jpg)
+
 Our first step towards open source artificial intelligence is a VUI, or a “voice user interface.”
 
 This voice interface needs to function offline for total privacy and to enable the most common operating system tasks to be performed quickly with simple spoken commands. Conversational elements are helpful as well, for testing and entertainment purposes. 
@@ -30,9 +32,7 @@ User minds would react to the environment, thanks to internal communication with
 
 Once these three levels are fully developed and able to intercommunicate, it would be possible to effectively simulate “sentience,” or “self awareness.”
 
-![Open Assistant System Map](http://openassistant.org/wp/wp-content/uploads/2018/06/oa_system_map.jpg)
-
-## Virtual Minds
+## Virtual Minds?
 
 Imagine having access to a limitless amount of “virtual minds” always available to answer questions or engage in interactive conversations. Imagine being able to “clone” yourself or your loved ones in digital form. Imagine controlling machines and online activity with your voice, gestures, or thought alone.
 
