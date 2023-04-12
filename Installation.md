@@ -1,24 +1,4 @@
-## [OA Download Page](https://openassistant.org/wp/download/)
-
-# Windows
-
-**Experimental** "**exe**": http://openassistant.org/download/oa-alpha-windows-0.2.2.zip
-
-Download, [unzip](http://www.peazip.org), and click "oa.exe" found within the "Open Assistant" folder.
-
-### Basic System Dependencies
-
-Install Python3: https://www.python.org/downloads/windows/
-
-### Install Modules
-  
- `pip3 install pywin32 keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
-
-### Other
-
-Maybe use [a package manager](https://chocolatey.org)
-
-* swig
+## [Current Arch Linux Download Page](https://gitlab.com/open-assistant/oa-arch) >
 
 # macOS
 
@@ -72,4 +52,6 @@ The package names may differ, the idea is the same..
 `sudo pacman -S swig espeak`
 
 `pip3 install keyboard sounddevice playsound requests pyttsx3 pocketsphinx psutil feedparser python-forecastio numpy`
+
+[Updated README](https://gitlab.com/open-assistant/oa-arch/-/blob/main/README.md) >
 
