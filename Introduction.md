@@ -2,13 +2,13 @@
 
 ## Make Your Own Minds
 
-Open Assistant is a decentralized open source personal assistant system able to complete an increasing amount of tasks using vocal commands.
+Open Assistant is a private, offline, open source personal assistant system able to complete operating system tasks using vocal commands.
 
-Our mission is to develop a free, decentralized, and open source artificial intelligence toolkit to enable anyone to create their own unique assistants regardless of machine or environment, an "AI OS" able to run multiple virtual "minds."
+Our mission is to develop a free, decentralized, and open source artificial intelligence toolkit to enable anyone in the world to create their own unique assistants regardless of machine or environment, ultimately an "AI OS" able to run multiple virtual "minds."
 
-Open Assistant is private. Your voice never leaves your machine. Everything runs entirely local. You are in complete control. Open Assistant is free software. You have freedom to download, view, copy, and change everything. 
+Open Assistant is entirely private. Your voice never leaves your machine. Everything runs entirely local. You are in complete control. Open Assistant is free software. You have total freedom to download, view, copy, and change the code. 
 
-Open Assistant is connected. Join a global team of passionate developers with a dream: Open AI For Everyone. This is a young functional prototype with a grand long-term vision. Help shape our system at these critical early stages!
+This is a young functional prototype with a grand long-term vision. Help shape our system at these critical early stages!
 
 ## VUI: Voice User Interface
 
