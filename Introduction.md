@@ -14,7 +14,7 @@ This is a young functional prototype with a grand long-term vision. Help shape o
 
 Our first step towards open source artificial intelligence is a VUI, or a “voice user interface.”
 
-This voice user interface should run entirely local for complete privacy and enable most common system tasks to be completed with simple spoken commands. A few conversational elements are helpful as well, for listening verification and entertainment purposes. 
+This voice interface needs to function offline for total privacy and to enable the most common operating system tasks to be performed quickly with simple spoken commands. Conversational elements are helpful as well, for testing and entertainment purposes. 
 
 At the core of Open Assistant are “boot mind” and “root mind”, which are primarily hard coded with retrieval based natural language processing to enable offline operation, increased accuracy, total privacy, and enhanced speed. Any spoken phrase not found within this common command set should eventually launch more advanced stand-alone intent based speech analysis.
 
