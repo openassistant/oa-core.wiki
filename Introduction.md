@@ -42,4 +42,4 @@ AI and interface advancements will benefit so many, granting elderly, children, 
 
 Our future is wide open for creativity and discovery within this growing field. “Minds” shall become the new “apps.” Our machines will increasingly learn how to adapt to us, rather than us adapting to them.
 
-We are all quite likely to enjoy a new era of prosperity and liberation as a result.
+We are bound to enjoy a new era of prosperity and liberation as a result.
